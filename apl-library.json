@@ -3,7 +3,7 @@
  "package": "socialdataanalysis",
  "version": "1.0.0",
  "title": "مكتبة socialdataanalysis للغة APL",
- "description": "مكتبة socialdataanalysis للغة APL. كلمات عربية للغة APL تلف حزمة socialdataanalysis.",
+ "description": "تحليل البيانات الاجتماعية بأسماء عربية: الترابط والعناقيد.",
  "entry": "socialdataanalysis_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
