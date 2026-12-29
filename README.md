@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة socialdataanalysis للغة APL
 
 مكتبة socialdataanalysis للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `socialdataanalysis`.
